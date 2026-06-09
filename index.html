@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr. Bamboo Fire Café | Tbilisi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <img src="assets/images/logo.png" alt="Mr. Bamboo" class="preloader-logo">
+  <div class="preloader-text">Igniting the fire</div>
+  <div class="flame"></div>
+</div>
+
+<!-- Cursor Glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Ambient Particles Canvas -->
+<canvas id="ambient-canvas"></canvas>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <img src="assets/images/logo.png" alt="Mr. Bamboo" style="height:40px;">
+    <span>Mr. Bamboo</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#story">Story</a></li>
+    <li><a href="#spaces">Spaces</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</button>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg-glow"></div>
+  <img src="assets/images/logo.png" alt="Mr. Bamboo Fire Café" class="hero-logo">
+  <h1>
+    Mr. Bamboo
+    <span>Fire Café</span>
+  </h1>
+  <p>Where the soul of bamboo meets the warmth of fire. Two sanctuaries in Tbilisi crafted for those who seek the extraordinary in every sip.</p>
+  <div class="scroll-indicator">
+    <span>Discover</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- About / Story -->
+<section class="about section-padding" id="story">
+  <div class="about-grid">
+    <div class="about-text">
+      <span class="section-label">Our Story</span>
+      <h2 class="section-title">Rooted in Nature,<br>Born from Fire</h2>
+      <p class="section-subtitle">
+        Mr. Bamboo Fire Café is more than a coffee destination—it is a sensory journey. Inspired by the resilience of bamboo and the transformative energy of fire, we have created spaces where premium craftsmanship meets primal comfort.
+      </p>
+      <p class="section-subtitle" style="margin-top: 16px;">
+        Every detail, from the golden glow of our interiors to the carefully curated aroma of our signature roasts, is designed to awaken something ancient and luxurious within you.
+      </p>
+      <div class="about-quote">
+        "Bamboo bends but never breaks. Fire warms but never consumes."
+      </div>
+    </div>
+    <div class="about-visual">
+      <div class="gold-box"></div>
+      <img src="assets/images/space-1.jpg" alt="Bamboo interior detail">
+    </div>
+  </div>
+</section>
+
+<!-- Spaces -->
+<section class="spaces section-padding" id="spaces">
+  <div class="spaces-header">
+    <span class="section-label">Our Sanctuaries</span>
+    <h2 class="section-title">Two Spaces, One Soul</h2>
+    <p class="section-subtitle mx-auto">
+      Each location carries its own character, yet both are bound by the same golden thread of warmth, design, and impeccable taste.
+    </p>
+  </div>
+
+  <div class="spaces-grid">
+    <!-- Space 1 -->
+    <div class="space-card">
+      <div class="space-image-wrap">
+        <img src="assets/images/space-1.jpg" alt="Space 1 - Saburtalo">
+        <div class="space-image-overlay"></div>
+        <div class="space-badge">The Warm Hearth</div>
+      </div>
+      <div class="space-content">
+        <h3>Space One</h3>
+        <div class="location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;stroke:var(--gold);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Saburtalo, Tbilisi
+        </div>
+        <p>
+          Intimate and radiant, our Saburtalo space wraps you in bamboo-clad walls and the soft flicker of artisan lighting. A neighborhood refuge where conversations linger and coffee becomes ceremony.
+        </p>
+        <div class="space-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            08:00 — 23:00
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            24 Seats
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Space 2 -->
+    <div class="space-card">
+      <div class="space-image-wrap">
+        <img src="assets/images/space-2.jpg" alt="Space 2 - Liberty Square">
+        <div class="space-image-overlay"></div>
+        <div class="space-badge">The Urban Sanctuary</div>
+      </div>
+      <div class="space-content">
+        <h3>Space Two</h3>
+        <div class="location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;stroke:var(--gold);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Liberty Square, Tbilisi
+        </div>
+        <p>
+          Bold and verdant, our Liberty Square location rises like a hidden jungle in the heart of the city. Lush greenery, reflective waters, and dramatic bamboo architecture create an atmosphere unlike anywhere else in Tbilisi.
+        </p>
+        <div class="space-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            07:00 — 00:00
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            40 Seats
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu Teaser -->
+<section class="menu section-padding" id="menu">
+  <div class="text-center">
+    <span class="section-label">The Experience</span>
+    <h2 class="section-title">Taste the Flame</h2>
+    <p class="section-subtitle mx-auto">
+      Our menu is a curated dialogue between earth and fire—single-origin coffees, fire-kissed pastries, and botanical infusions.
+    </p>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-item">
+      <svg class="menu-icon" viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+      <h4>Signature Coffee</h4>
+      <p>Ethiopian and Colombian single origins, bamboo-charcoal roasted in-house for a smoky, caramel finish.</p>
+    </div>
+    <div class="menu-item">
+      <svg class="menu-icon" viewBox="0 0 24 24"><path d="M8.56 2.75c.38-.28.83-.45 1.31-.45h4.26c.48 0 .93.17 1.31.45l3.14 2.25c.58.42.92 1.08.92 1.78v10.44c0 .7-.34 1.36-.92 1.78l-3.14 2.25c-.38.28-.83.45-1.31.45H9.87c-.48 0-.93-.17-1.31-.45L5.42 18c-.58-.42-.92-1.08-.92-1.78V5.78c0-.7.34-1.36.92-1.78l3.14-2.25z"></path><path d="M12 8v8"></path><path d="M8 12h8"></path></svg>
+      <h4>Fire Kitchen</h4>
+      <p>Artisan sourdough, wood-fired flatbreads, and seasonal small plates kissed by open flame.</p>
+    </div>
+    <div class="menu-item">
+      <svg class="menu-icon" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+      <h4>Botanical Elixirs</h4>
+      <p>House-made bamboo leaf tea, smoked honey lattes, and fire-brewed herbal infusions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Visit -->
+<section class="visit section-padding" id="visit">
+  <div class="visit-content">
+    <span class="section-label">Join Us</span>
+    <h2 class="section-title">The Fire Awaits</h2>
+    <p class="section-subtitle mx-auto">
+      Whether you seek a quiet corner in Saburtalo or an immersive escape at Liberty Square, your table is ready.
+    </p>
+    <a href="#" class="cta-btn">Reserve Your Table</a>
+
+    <div class="contact-info">
+      <div class="contact-block">
+        <h5>Saburtalo</h5>
+        <p>Space One<br>Daily 08:00 — 23:00<br>Tbilisi, Georgia</p>
+      </div>
+      <div class="contact-block">
+        <h5>Liberty Square</h5>
+        <p>Space Two<br>Daily 07:00 — 00:00<br>Tbilisi, Georgia</p>
+      </div>
+      <div class="contact-block">
+        <h5>Connect</h5>
+        <p>hello@mrbamboo.ge<br>@mrbamboofirecafe<br>+995 555 12 34 56</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <img src="assets/images/logo.png" alt="Mr. Bamboo" class="footer-logo">
+  <p>© 2026 Mr. Bamboo Fire Café. All rights reserved. Crafted with fire in Tbilisi.</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
